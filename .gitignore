@@ -1,0 +1,17 @@
+# Учётные данные
+.env
+
+# Временные файлы загрузки
+temp_downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
